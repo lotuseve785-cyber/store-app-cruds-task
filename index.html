@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> Abb Store Mangment</title>
+  <!--Bootstrap-->
+  <link rel="stylesheet" href="./bootstrap-5.3.8-dist/css/bootstrap.min.css">
+  <!--Google Font-->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alan+Sans:wght@300..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+<!--font asweam-->
+<link rel="stylesheet"  href="./fontawesom/css/all.css">
+  <!--file css-->
+  <link rel="stylesheet" href="./css/style.css">
+
+</head>
+<body>
+  <header>
+    <div class="text-center p-3 text-light bg-primary p-3">
+      <h1 class="fw-bold mb-3 display-4">Store Management System</h1>
+      <p class="fs-4"> Efficiently manage your product inventory</p>
+
+
+    </div>
+  </header>
+  <section class="bg-light  data vh-0 p-5">
+    <div class="container bg-white">
+      <div class="row">
+        <div class="form bg-white p-4 d-flex -center ">
+          <i class="fa-solid fa-circle-plus text-primary fs-2"></i>
+          <h2 class="m-0 mx-2 text-primary ">
+            Add New Product
+          </h2>
+
+        </div>
+        <form>
+        <div class="d-flex  gap-2">
+
+        <div class="form-floating   col-lg-6           mb-3 bg-white mt-3 ">
+
+  <input type="text"  id="productName"           class="form-control  py-0 rounded-0 border-bottom border-3 border-primary " id="productName">
+         <label for="ProductName" class="mb-0 ">
+<i class="fa-solid fa-tag"></i>
+    Product Name</label>
+
+</div>
+<div class="form-floating  col-lg-6   mb-3  mt-3     ">
+  <input type="text" class="form-control  py-0 rounded-0 border-bottom border-3 border-primary        " id="productPrice">
+  <label for="productPrice">
+<i class="fa-solid fa-dollar-sign"></i>
+
+   Product price </label>
+</div>
+
+
+
+
+</div>
+        <div class="d-flex gap-2">
+        <div class="form-floating     col-lg-6         mb-3 bg-white mt-3 ">
+
+  <input type="text" class="form-control  py-0 rounded-0 border-bottom border-3 border-primary " id="productCategory">
+         <label for="productCategory" class="mb-0 ">
+<i class="fa-solid fa-table-cells-large"></i>
+    Product Category</label>
+
+</div>
+<div class="form-floating   mb-3 mt-3  col-lg-6   ">
+  <input type="file" class="form-control   rounded-0 border-bottom border-3 border-primary        " id="productImage">
+  <label for="productImage" class="p-1">
+<i class="fa-solid fa-image"></i>
+
+   Product image </label>
+</div>
+        </div>
+
+        <div class="">
+        <div class="form-floating          mb-3  mt-3 ">
+
+  <input type="text" class="form-control  py-0 rounded-0 border-bottom border-3 border-primary " id="productDescription">
+         <label for="ProductDescription" class="mb-0 ">
+<i class="fa-solid fa-rectangle-list"></i>
+    Product Description</label>
+
+</div>
+   <div class="d-flex justify-content-between aline-item-center">
+<div>
+     <button type="button" onclick="addProduct()"  class="p-3 w-100 fw-bold mx-4 text-light bg-primary mt-4 mb-5" id="btn">
+          <i class="fa-solid fa-circle-plus text-light fs-6"></i>
+      Add Product
+    </button>
+
+
+
+
+
+
+
+
+   </div>
+
+<div class="w-50">
+
+    <input type="search" id="text" class="form-control  border border-black mt-4" placeholder="">
+</div>
+
+
+    </div>
+</form>
+</div>
+    </div>
+  </section>
+   <section class="cards bg-light vh-50">
+    <div class="container">
+    <div class="bage d-flex justify-content-between">
+      <div class="text d-flex aline-item-center gap-2">
+        <i class="fa-solid fa-table-cells-large fs-2"></i>
+        <h2 class="fw-bold">
+          Product Inventory
+        </h2>
+      </div>
+      <div class="">
+        <button type="button" class="btn btn-primary">
+           Product <span class="badge text-light fw-bold">3</span>
+</button>
+      </div>
+    </div>
+    <div class="products-cards">
+      <div class="row" id="rowData">
+
+      </div>
+    </div>
+    </div>
+   </section>
+
+<script src="./bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
+    <script src="./js/main.js"></script>
+  
+
+</body>
+</html>

@@ -1,0 +1,41 @@
+body{
+font-family: "Alan Sans", sans-serif;
+}
+
+ .data .row{
+  box-shadow: 0 0 20px rgb(182, 181, 181);
+}
+
+.form{
+  border-bottom: 2px solid rgb(233, 231, 231);
+}
+
+.form-control{
+  border: unset;
+
+
+
+}
+.form-control:focus{
+  box-shadow: unset;
+}
+
+button{
+  border: 1px solid blue;
+
+}
+.product-card img{
+
+  object-fit: contain;
+
+}
+
+.card{
+  position: relative;
+}
+.card .badge{
+ position: absolute;
+ left: 80%;
+top: 5%;
+
+}
